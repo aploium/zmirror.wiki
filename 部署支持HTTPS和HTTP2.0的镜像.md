@@ -103,7 +103,7 @@ cd certbot &&
 ./certbot-auto certonly --agree-tos -t --standalone -d lovelucia.zmirrordemo.com
 ```
 
-如果一切顺利, 此时你应该能看到如下的输出:
+如果一切顺利, 此时你应该能看到如下的输出:  
 
 > IMPORTANT NOTES:  
 > \- Congratulations! Your certificate and chain have been saved at  
@@ -133,11 +133,13 @@ nano my-first-mirror-site.conf
 加入以下内容(记得修改对应的域名和文件夹等东西)
 ```conf
 <IfModule mod_ssl.c>
-    SSLCipherSuite HIGH:MEDIUM:!aNULL:!MD5  # 这个也没什么用, 无视掉就行
+    SSLCipherSuite HIGH:MEDIUM:!aNULL:!MD5
     <VirtualHost *:443>
-        ServerName lovelucia.zmirrordemo.com  # 域名, 记得修改成你自己的
-
-        ServerAdmin root@localhost  # 这个没用的
+        # 域名, 记得修改成你自己的
+        ServerName lovelucia.zmirrordemo.com
+        
+        # 这个没用的
+        ServerAdmin root@localhost
         
         
         
@@ -149,7 +151,8 @@ nano my-first-mirror-site.conf
 
         # ##### WSGI 这部分是重点  ######
         WSGIDaemonProcess zmirror_google user=www-data group=www-data threads=16
-        WSGIScriptAlias / /var/www/zmirror/wsgi.py #这是刚刚安装的zmirror的路径
+        #这是刚刚安装的zmirror的路径
+        WSGIScriptAlias / /var/www/zmirror/wsgi.py
         WSGIPassAuthorization On
 
         # 给予zmirror文件夹权限
@@ -163,9 +166,12 @@ nano my-first-mirror-site.conf
        # ######### SSL部分 这部分告诉Apache你的证书和私钥在哪 #########
        # 下面使用的是刚刚let's encrypt给我们的证书, 你也可以用别的
         SSLEngine on
-        SSLCertificateFile /etc/letsencrypt/live/lovelucia.zmirrordemo.com/privkey.pem  # 私钥
-        SSLCertificateKeyFile /etc/letsencrypt/live/lovelucia.zmirrordemo.com/cert.pem  # 证书
-        SSLCertificateChainFile /etc/letsencrypt/live/lovelucia.zmirrordemo.com/chain.pem  # 证书链
+        # 私钥
+        SSLCertificateFile /etc/letsencrypt/live/lovelucia.zmirrordemo.com/cert.pem
+        # 证书
+        SSLCertificateKeyFile /etc/letsencrypt/live/lovelucia.zmirrordemo.com/privkey.pem
+        # 证书链
+        SSLCertificateChainFile /etc/letsencrypt/live/lovelucia.zmirrordemo.com/chain.pem
        
        # HTTP/2
         <IfModule http2_module>
