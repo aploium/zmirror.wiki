@@ -61,6 +61,7 @@ cp more_configs/config_google_and_zhwikipedia.py config.py
 ```
 
 之后需要手动修改 `config.py`, 在里面加上自己的域名  
+某些版本的nano可能无法显示中文, 但是不影响修改, 也不会导致内容错乱, 只是没有对应字体  
 ```shell
 nano config.py
 ```
@@ -134,7 +135,7 @@ nano my-first-mirror-site.conf
 <IfModule mod_ssl.c>
     SSLCipherSuite HIGH:MEDIUM:!aNULL:!MD5  # 这个也没什么用, 无视掉就行
     <VirtualHost *:443>
-        ServerName g.zmirrordemo.com  # 域名, 记得修改成你自己的
+        ServerName lovelucia.zmirrordemo.com  # 域名, 记得修改成你自己的
 
         ServerAdmin root@localhost  # 这个没用的
         
