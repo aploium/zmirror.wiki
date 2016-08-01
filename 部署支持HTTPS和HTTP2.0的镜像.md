@@ -55,8 +55,8 @@ sudo apt-get install libapache2-mod-wsgi-py3 -y
 cd /var/www &&
 git clone https://github.com/aploium/zmirror &&
 cd zmirror &&
-chown -R www-data zmirror && 
-chgrp -R www-data zmirror &&
+chown -R www-data . && 
+chgrp -R www-data . &&
 cp more_configs/config_google_and_zhwikipedia.py config.py
 ```
 
