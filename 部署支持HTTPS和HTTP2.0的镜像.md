@@ -1,6 +1,8 @@
 本教程使用zmirror自带的配置文件, 在一台**全新安装**的Ubuntu服务器上部署部署支持HTTPS和HTTP/2的zmirror镜像  
 本教程以Google镜像为例  
 适用于 ubuntu 14.04/16.04  
+其余操作系统请自行折腾(没精力)  
+
 
 暂时只能手动部署, 自动部署脚本 [zmirror-onekey](https://github.com/aploium/zmirror-onekey) 仍在开发中, 欢迎贡献代码  
   
