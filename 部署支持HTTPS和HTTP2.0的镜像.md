@@ -198,7 +198,7 @@ nano my-first-mirror-site.conf
 ### 存在的一个小问题
 按照上面的配置完成后, https的网站是可以直接访问了, 但是访问http无法直接跳转到https.  
 请在 `/etc/apache2/sites-enabled/000-default.conf` 中加入以下设置, 使得HTTP能自动跳转到HTTPS  
-加在<VirtualHost></VirtualHost>括起来范围的里面  
+加在\<VirtualHost\>\</VirtualHost\>括起来范围的里面  
 ```
 <IfModule mod_rewrite.c>
     RewriteEngine On
