@@ -1,5 +1,3 @@
-# 使用七牛作为zmirror镜像CDN
-
 在继续本教程之前, 假设你已经成功部署了zmirror镜像  
 若尚未部署, 请使用[zmirror一键部署脚本](https://github.com/aploium/zmirror-onekey)进行部署  
 [手动部署教程](https://github.com/aploium/zmirror/wiki/%E9%83%A8%E7%BD%B2%E6%94%AF%E6%8C%81HTTPS%E5%92%8CHTTP2.0%E7%9A%84%E9%95%9C%E5%83%8F)也有, 但是除非自动部署失败, 否则建议用自动部署脚本  
